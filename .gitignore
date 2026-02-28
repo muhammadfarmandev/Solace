@@ -1,0 +1,24 @@
+# Dependency directories
+node_modules/
+
+# Build outputs
+.next/
+dist/
+out/
+coverage/
+
+# Local env files
+.env
+.env.*
+!.env.example
+
+# Cursor / local workspace metadata
+.cursor/
+
+# Project-specific exclusions
+Template Codes/
+CURSOR.md
+
+# OS/IDE files
+.DS_Store
+Thumbs.db
